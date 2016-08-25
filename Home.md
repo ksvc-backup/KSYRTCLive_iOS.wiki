@@ -18,7 +18,7 @@
 ![使用流程图](http://ks3-cn-beijing.ksyun.com/ksy.vcloud.sdk/rtc/lianmai.png)
 ##注册
 ### 配置鉴权信息
-具体参见[鉴权逻辑](https://github.com/ksvc/KSYLive_iOS/wiki/%E9%89%B4%E6%9D%83)
+具体参见[鉴权逻辑](https://github.com/ksvc/KSYRTCLive_iOS/wiki/%E9%89%B4%E6%9D%83)
 
 ### 发起注册消息
 ```
@@ -28,7 +28,7 @@
 
 ## 发起呼叫
 ### 配置音视频参数
-具体参见[音视频参数](https://github.com/ksvc/KSYLive_iOS/wiki/%E9%9F%B3%E8%A7%86%E9%A2%91%E5%8F%82%E6%95%B0)
+具体参见[音视频参数](https://github.com/ksvc/KSYRTCLive_iOS/wiki/%E9%9F%B3%E8%A7%86%E9%A2%91%E5%8F%82%E6%95%B0)
 ### 发起呼叫
 remoteid就是对端指定的localid，依然可以在回调中得到错误码。
 ```
@@ -36,7 +36,7 @@ remoteid就是对端指定的localid，依然可以在回调中得到错误码�
 ```
 ## 应答呼叫
 ### 配置音视频参数
-具体参见[音视频参数](https://github.com/ksvc/KSYLive_iOS/wiki/%E9%9F%B3%E8%A7%86%E9%A2%91%E5%8F%82%E6%95%B0)
+具体参见[音视频参数](https://github.com/ksvc/KSYRTCLive_iOS/wiki/%E9%9F%B3%E8%A7%86%E9%A2%91%E5%8F%82%E6%95%B0)
 ### 应答呼叫
 会收到onincomingcall回调，建议收到该回调后应答，在回调中得到错误码。
 ```
@@ -44,7 +44,7 @@ remoteid就是对端指定的localid，依然可以在回调中得到错误码�
 ```
 ## 连麦建立
 
-oncallstart回调触发,客户可以在这里指定渲染的方式，小窗口的位置，大小等信息。具体参考[回调函数](https://github.com/ksvc/KSYLive_iOS/wiki/%E5%9B%9E%E8%B0%83%E6%8E%A5%E5%8F%A3)
+oncallstart回调触发,客户可以在这里指定渲染的方式，小窗口的位置，大小等信息。具体参考[回调函数](https://github.com/ksvc/KSYRTCLive_iOS/wiki/%E5%9B%9E%E8%B0%83%E6%8E%A5%E5%8F%A3)
 
 ###连麦断开
 ```
@@ -62,4 +62,4 @@ oncallstart回调触发,客户可以在这里指定渲染的方式，小窗口�
 
 ```
 ##特色功能
-具体参看[连麦的特色功能](https://github.com/ksvc/KSYLive_iOS/wiki/%E7%89%B9%E8%89%B2%E5%8A%9F%E8%83%BD)
+具体参看[连麦的特色功能](https://github.com/ksvc/KSYRTCLive_iOS/wiki/%E7%89%B9%E8%89%B2%E5%8A%9F%E8%83%BD)
