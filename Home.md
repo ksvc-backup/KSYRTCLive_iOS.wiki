@@ -44,7 +44,7 @@ remoteid就是对端指定的localid，依然可以在回调中得到错误码�
 ```
 ## 连麦建立
 
-oncallstart回调触发,客户可以在这里指定渲染的方式，小窗口的位置，大小等信息。具体参考[回调函数](https://github.com/ksvc/KSYRTCLive_iOS/wiki/%E5%9B%9E%E8%B0%83%E6%8E%A5%E5%8F%A3)
+kit类的oncallstart回调触发,kit类会做视频渲染和声音混音操作。
 
 ###连麦断开
 ```
