@@ -30,7 +30,7 @@
 确保双方都注册成功，方可以发起呼叫!!
 
 ### 配置音视频参数
-具体参见[音视频参数](https://github.com/ksvc/KSYRTCLive_iOS/wiki/%E9%9F%B3%E8%A7%86%E9%A2%91%E5%8F%82%E6%95%B0)
+具体参见[音视频参数](avparameter)
 ### 发起呼叫
 remoteid就是对端指定的localid，依然可以在回调中得到错误码。
 ```
@@ -38,7 +38,7 @@ remoteid就是对端指定的localid，依然可以在回调中得到错误码�
 ```
 ## 应答呼叫
 ### 配置音视频参数
-具体参见[音视频参数](https://github.com/ksvc/KSYRTCLive_iOS/wiki/%E9%9F%B3%E8%A7%86%E9%A2%91%E5%8F%82%E6%95%B0)
+具体参见[音视频参数](avparameter)
 ### 应答呼叫
 会收到onincomingcall回调，建议收到该回调后应答，在回调中得到错误码。
 ```
@@ -64,4 +64,4 @@ kit类的oncallstart回调触发,kit类会做视频渲染和声音混音操作�
 
 ```
 ##特色功能
-具体参看[连麦的特色功能](https://github.com/ksvc/KSYRTCLive_iOS/wiki/%E7%89%B9%E8%89%B2%E5%8A%9F%E8%83%BD)
+具体参看[连麦的特色功能](feature)
