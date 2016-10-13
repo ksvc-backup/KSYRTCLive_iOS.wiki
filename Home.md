@@ -18,7 +18,7 @@
 ![使用流程图](wiki/images/lianmai.png)
 ##注册
 ### 配置鉴权信息
-具体参见[鉴权逻辑](https://github.com/ksvc/KSYRTCLive_iOS/wiki/%E9%89%B4%E6%9D%83)
+具体参见[鉴权逻辑](auth)
 
 ### 发起注册消息
 ```
