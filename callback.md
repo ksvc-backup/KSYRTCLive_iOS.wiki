@@ -1,10 +1,10 @@
 用户可自定义丰富的回调函数
 通过状态码，可以知道当前连麦的状态，而且对于一些复杂的回调,请使用kit类的回调。
-连麦建立的回调
+###连麦建立的回调
 ```
 @property (nonatomic, copy)void (^onCallStart)(int status);
 ```
-连麦停止的回调
+###连麦停止的回调
 ```
 @property (nonatomic, copy)void (^onCallStop)(int status);
 ```
