@@ -52,8 +52,8 @@ remoteid就是对端指定的localid，依然可以在回调中得到错误码�
 [_kit.rtcSteamer rejectCall];
 
 ```
-###特色功能
-具体参看[连麦的特色功能](feature)
+###高级功能
+具体参看[连麦的高级功能](feature)
 
 ###注意事项：
 ```
