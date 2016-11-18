@@ -14,6 +14,8 @@ uid:本地id的信息
 signature:生成的签名(需要uid字段）具体算法参考：http://v.ksyun.com/doc.html#/doc/livesdk.md
 ```
 ### 1.3鉴权需要注意的事项
+需要找金山技术支持申请白名单
+
 **uid是必选项目**,生成signature需要计算在内。
 
 需要注意所有的Resource必须是排序状态，所以uid应该在uniqname前面，nonce后面，请不要随意填写。
