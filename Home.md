@@ -37,7 +37,8 @@ remoteid就是对端指定的localid，依然可以在回调中得到错误码�
 [_kit.rtcSteamer answerCall];
 ```
 ### 连麦建立
-具体渲染逻辑参见source目录下的kit类。
+具体渲染逻辑参见source目录下的kit类，连麦的视频都是带美颜效果的。
+
 ###连麦断开
 ```
 [_kit.rtcSteamer stopCall];
