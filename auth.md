@@ -1,7 +1,7 @@
 ### 1.1配置鉴权参数
 ```   
     //设置鉴权信息,域名＋鉴权串形式，域名使用https://rtc.vcloud.ks-live.com:6001，鉴权串请客户在自己的appserver生成。
-    _kit.rtcSteamer.authString = @"https://rtc.vcloud.ks-live.com:6001/auth?accesskey=D8uDWZ88ZK8/eZHmRm&expire=1470212584&nonce=wybR8MEyhOpALCGh7xg17R5ejDrtk0&public=0&uniqname=apptest&signature=uFByPHHUKbszXR2t5NAuoUgTw%3D&uid＝1000";
+    _kit.rtcSteamer.authString = @"https://rtc.vcloud.ks-live.com:6001/auth?accesskey=D8uDWZ88ZK8/eZHmRm&expire=1470212584&nonce=wybR8MEyhOpALCGh7xg17R5ejDrtk0&uniqname=apptest&signature=uFByPHHUKbszXR2t5NAuoUgTw%3D&uid＝1000";
 ```
 ### 1.2鉴权信息参数说明：
 ```
@@ -23,6 +23,6 @@ signature:生成的签名(需要uid字段）具体算法参考：http://v.ksyun.
 简单的鉴权规则如下：
 ```
 stringToSign = "GET\n" + str(expiretime) + "\n"
-strResource = "nonce=" + nonce + "&public=" + public + "&uid=" + uid + "&uniqname=" + UNIQNAME
+strResource = "nonce=" + nonce + "&uid=" + uid + "&uniqname=" + UNIQNAME
 stringToSign2 = stringToSign + strResource
 ```
