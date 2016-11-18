@@ -8,15 +8,15 @@
 ```
 @property (nonatomic, copy)void (^onCallStop)(int status);
 ```
-### 注册完成的回调（没有默认回调）
+### 注册完成的回调
 ```
 @property (nonatomic, copy)void (^onRegister)(int status);
 ```
-### 反注册完成的回调（没有默认回调）
+### 反注册完成的回调
 ```
 @property (nonatomic, copy)void (^onUnRegister)(int status);
 ```
-### 远端有呼叫到来的回调（没有默认回调）
+### 远端有呼叫到来的回调
 ```
 @property (nonatomic, copy)void (^onCallInComing)(char* remoteURI);
 
