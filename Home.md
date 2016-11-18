@@ -47,7 +47,7 @@ remoteid就是对端指定的localid，依然可以在回调中得到错误码�
 ```
 [_kit.rtcSteamer unRegisterRTC];
 ```
-## 拒绝连麦
+### 拒绝连麦
 ```
 [_kit.rtcSteamer rejectCall];
 
