@@ -21,6 +21,6 @@ uid是必选项目，生成signature需要计算在内。
 简单的鉴权规则如下：
 ```
 stringToSign = "GET\n" + str(expiretime) + "\n"
-strResource = "nonce=" + nonce + "&uid=" + uid + "&uniqname=" + UNIQNAME
+strResource = "nonce=" + nonce + "&public=" + public + "&uid=" + uid + "&uniqname=" + UNIQNAME
 stringToSign2 = stringToSign + strResource
 ```
