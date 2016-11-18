@@ -16,19 +16,14 @@
 
 ##连麦客户使用流程图
 ![使用流程图](wiki/images/lianmai.png)
-##注册
+
+
 ### 配置鉴权信息
 具体参见[鉴权逻辑](auth)
-
-### 发起注册消息
+### 发起注册
 ```
 [_kit.rtcSteamer registerRTC];
 ```
-如果注册出错，可以在注册回调里得到错误码。
-
-## 发起呼叫
-确保双方都注册成功，方可以发起呼叫!!
-
 ### 配置音视频参数
 具体参见[音视频参数](avparameter)
 ### 发起呼叫
@@ -36,24 +31,18 @@ remoteid就是对端指定的localid，依然可以在回调中得到错误码�
 ```
 -(int) startCall:(NSString*) remoteid;
 ```
-## 应答呼叫
-### 配置音视频参数
-具体参见[音视频参数](avparameter)
 ### 应答呼叫
 会收到onincomingcall回调，建议收到该回调后应答，在回调中得到错误码。
 ```
 [_kit.rtcSteamer answerCall];
 ```
-## 连麦建立
-
-kit类的oncallstart回调触发,kit类会做视频渲染和声音混音操作。
-
+### 连麦建立
+具体渲染逻辑参见source目录下的kit类。
 ###连麦断开
 ```
 [_kit.rtcSteamer stopCall];
 ```
-
-## 反注册
+### 反注册
 注意，会销毁掉register时候生成的对象，建议放在dealloc函数。
 ```
 [_kit.rtcSteamer unRegisterRTC];
@@ -65,3 +54,8 @@ kit类的oncallstart回调触发,kit类会做视频渲染和声音混音操作�
 ```
 ##特色功能
 具体参看[连麦的特色功能](feature)
+
+注意事项：
+1：双方都注册上才能进行连麦操作。
+2：unRegisterRTC会析构掉所有的对象，如果在呼叫中，请一定在stopcall后调用。
+
