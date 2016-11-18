@@ -52,10 +52,13 @@ remoteid就是对端指定的localid，依然可以在回调中得到错误码�
 [_kit.rtcSteamer rejectCall];
 
 ```
-##特色功能
+###特色功能
 具体参看[连麦的特色功能](feature)
 
-注意事项：
+###注意事项：
+```
 1：双方都注册上才能进行连麦操作。
 2：unRegisterRTC会析构掉所有的对象，如果在呼叫中，请一定在stopcall后调用。
+
+```
 
