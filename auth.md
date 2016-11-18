@@ -9,7 +9,7 @@ accesskey: 公钥，长度为20个字符的ASCII字符串，由金山云颁发�
 uniqname: 由金山云颁发，用于唯一标识客户身份。
 expire:签名的过期时间，Linux UTC标准时间戳，如1141889120，超过此时间的URL将无法使用
 nonce:可选，随机数
-uid:用户的user id信息
+uid:本地id的信息
 signature:生成的签名(需要uid字段）具体算法参考：http://v.ksyun.com/doc.html#/doc/livesdk.md
 ```
 ### 1.3鉴权需要注意的事项
