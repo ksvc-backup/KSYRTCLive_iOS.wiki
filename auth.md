@@ -2,12 +2,6 @@
 ```   
     //设置鉴权信息,域名＋鉴权串形式，域名使用https://rtc.vcloud.ks-live.com:6001，鉴权串请客户在自己的appserver生成。
     _kit.rtcSteamer.authString = @"https://rtc.vcloud.ks-live.com:6001/auth?accesskey=D8uDWZ88ZK8/eZHmRm&expire=1470212584&nonce=wybR8MEyhOpALCGh7xg17R5ejDrtk0&public=0&uniqname=apptest&signature=uFByPHHUKbszXR2t5NAuoUgTw%3D&uid＝1000";
-    //设定公司后缀
-    _kit.rtcSteamer.uniqName = @"apptest";
-    //设置查询domain服务器地址，内部使用，客户只需要设置
-    _kit.rtcSteamer.queryDomainString = @"http://rtc.vcloud.ks-live.com:6000/querydomain";
-    //配置自己的id,作为唯一标示
-    _kit.rtcSteamer.localId =@"10";
 ```
 ### 1.2鉴权信息参数说明：
 ```
@@ -28,5 +22,5 @@ uid是必选项目，生成signature需要计算在内。
 ```
 stringToSign = "GET\n" + str(expiretime) + "\n"
 strResource = "nonce=" + nonce + "&uid=" + uid + "&uniqname=" + UNIQNAME
-stringToSign = stringToSign + strResource
+stringToSign2 = stringToSign + strResource
 ```
