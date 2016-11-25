@@ -33,12 +33,11 @@
 ```
 ## 除注册外的其他错误码
 ```
-KSYRTCErrorNone = 0,
- KSYRTCErrorFatal = -1,
- KSYRTCErrorUnknown = -2,
- KSYRTCErrorInvalidParam = -3,
- KSYRTCErrorSDKFail = -4,
- KSYRTCErrorNotSupport = -5,
- KSYRTCErrorInvalidState = -6,
- KSYRTCErrorLackOfResource = -7
+ KSYRTCErrorNone = 0,            ---  成功
+ KSYRTCErrorFatal = -1,          ---  致命错误，
+ KSYRTCErrorUnknown = -2,        ---  未知错误，
+ KSYRTCErrorInvalidParam = -3,   ---  输入参数错误
+ KSYRTCErrorSDKFail = -4,        ---  SDK内部错误
+ KSYRTCErrorNotSupport = -5,     ---  不支持此调用
+ KSYRTCErrorInvalidState = -6,   ---  内部状态错误
 ```
