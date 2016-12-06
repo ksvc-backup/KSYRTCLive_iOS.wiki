@@ -1,6 +1,4 @@
 #[[连麦|home]]
 * [[鉴权|auth]]
-* [[回调接口|callback]]
-* [[音视频参数|avparameter]]
 * [[特色功能|feature]]
 * [[错误码|errorcode]]
