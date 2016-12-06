@@ -145,7 +145,7 @@ _kit.cameraPosition = [self.presetCfgView cameraPos];／／摄像头位置}
 [_kit.rtcSteamer rejectCall];
 
 ```
-##主播融合图
+##主播侧音视频融合图
 ![rtc](wiki/images/rtc.png)
 
 * 视频发送：
