@@ -156,7 +156,7 @@ _kit.cameraPosition = [self.presetCfgView cameraPos];／／摄像头位置}
 ```
   辅播 －》KSYRTCStreamer(连麦模块）－－－－－－－－－－－－》
                                                       KSYRTCFilter(融合模块）－－》观众`
-  KSYGPUC`amera（视频采集）－》KSYGPUFilter(美颜滤镜）－－》
+  KSYGPUCamera（视频采集）－》KSYGPUFilter(美颜滤镜）－－》
 ```
 * 音频发送：
 ```
