@@ -26,7 +26,7 @@
 
 
 ##连麦场景
-![场景图](wiki/images/rtc3.jpg)
+![场景图](wiki/images/rtc2.png)
 * （主播和观众连麦模式）
 
   *  主播注册上，开始直播。
