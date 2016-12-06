@@ -154,7 +154,8 @@ _kit.cameraPosition = [self.presetCfgView cameraPos];／／摄像头位置}
 ```
 * 视频接收：
 ```
-  辅播 －》KSYRTCStreamer(连麦模块）－－－－－－－－－－》KSYRTCFilter(融合模块）－－》观众`
+  辅播 －》KSYRTCStreamer(连麦模块）－－－－－－－－－－－－》
+                                                      KSYRTCFilter(融合模块）－－》观众`
   KSYGPUC`amera（视频采集）－》KSYGPUFilter(美颜滤镜）－－》
 ```
 * 音频发送：
@@ -163,8 +164,9 @@ _kit.cameraPosition = [self.presetCfgView cameraPos];／／摄像头位置}
 ```
 * 音频接收：
 ```
-   辅播 －》KSYRTCStreamer(连麦模块）－》KSYAudioMixer(混音模块）－－》观众
-   KSYAudioCapture（音频采集）－－－－－》
+   辅播 －》KSYRTCStreamer(连麦模块）－－》
+                                       KSYAudioMixer(混音模块）－－》观众
+   KSYAudioCapture（音频采集）－－－－－－》
 ```
 
 ###高级功能
