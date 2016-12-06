@@ -21,7 +21,7 @@
     * 连麦的双方都有一个唯一id+公司名，鉴权时候需要用到，千万别重复了。
     * 连麦双方必须都注册上才能够连麦，推荐的方式是主播注册成功，辅播发起呼叫前注册。
     * 停止连麦后，还要反注册掉才行。
-    * 本sdk依赖[推流主版本](https://github.com/ksvc/KSYLive_iOS)，具体依赖哪个版本可以参看releasenote.
+    * 本sdk依赖![推流主版本](https://github.com/ksvc/KSYLive_iOS),具体依赖哪个版本可以参看releasenote.
     * 当前支持一对一连麦，一对多连麦处于开发中。
 
 
