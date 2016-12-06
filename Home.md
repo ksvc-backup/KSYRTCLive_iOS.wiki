@@ -145,14 +145,28 @@ _kit.cameraPosition = [self.presetCfgView cameraPos];／／摄像头位置}
 [_kit.rtcSteamer rejectCall];
 
 ```
-##连麦类图
+##主播融合图
 ![rtc](wiki/images/rtc.png)
 
-视频发送：
+* 视频发送：
+```
    KSYGPUCamera（视频采集）－》KSYGPUFilter(美颜滤镜）－》KSYRTCStreamer(连麦模块）－》辅播
-视频接收：
-   辅播 －》KSYRTCStreamer(连麦模块）－－－－－－－－－－》KSYRTCFilter(融合模块）－－》观众
-   KSYGPUCamera（视频采集）－》KSYGPUFilter(美颜滤镜）－－》
+```
+* 视频接收：
+```
+  辅播 －》KSYRTCStreamer(连麦模块）－－－－－－－－－－》KSYRTCFilter(融合模块）－－》观众`
+  KSYGPUC`amera（视频采集）－》KSYGPUFilter(美颜滤镜）－－》
+```
+* 音频发送：
+```
+   KSYAudioCapture（音频采集）－》回音消除模块－》KSYRTCStreamer(连麦模块）－》辅播
+```
+* 音频接收：
+```
+   辅播 －》KSYRTCStreamer(连麦模块）－》KSYAudioMixer(混音模块）－－》观众
+   KSYAudioCapture（音频采集）－－－－－》
+```
+
 ###高级功能
 具体参看[连麦的高级功能](feature)
 
