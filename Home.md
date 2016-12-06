@@ -148,8 +148,11 @@ _kit.cameraPosition = [self.presetCfgView cameraPos];／／摄像头位置}
 ##连麦类图
 ![rtc](wiki/images/rtc.png)
 
-只想说2点，我们是美颜后的图像和做过回音消除的音频。
-
+视频发送：
+   KSYGPUCamera（视频采集）－》KSYGPUFilter(美颜滤镜）－》KSYRTCStreamer(连麦模块）－》辅播
+视频接收：
+   辅播 －》KSYRTCStreamer(连麦模块）－－－－－－－－－－》KSYRTCFilter(融合模块）－－》观众
+   KSYGPUCamera（视频采集）－》KSYGPUFilter(美颜滤镜）－－》
 ###高级功能
 具体参看[连麦的高级功能](feature)
 
