@@ -20,3 +20,33 @@
     _kit.customViewRect = CGRectMake(0.6, 0.6, 0.3, 0.3);
     _kit.customViewLayer = 5;
 ```
+
+## faceunity贴纸集成
+导入的库和头文件：
+* framework/faceunity/libnama.a
+* framework/faceunity/authpack.h
+* framework/faceunity/funama.h
+* framework/faceunity/FURenderer.h
+
+导入的贴纸文件：
+* framework/faceunity/*.bundle
+
+贴纸滤镜文件：
+* source/KSYFaceunityFilter.h/m
+
+第一步：导入贴纸文件
+```
+NSArray * g_item_names = @[@"kitty.bundle",@"fox.bundle"];
+KSYFaceunityFilter *faceUnityFilter = [[KSYFaceunityFilter alloc]initWithArray:g_item_names];
+```
+每个bundle文件对应一个贴纸文件，用bundle文件数组初始化KSYFaceunityFilter类即可。
+
+第二步：选择贴纸
+```
+ faceUnityFilter.choosedIndex = 1;
+```
+index就是第一步操作里数组的index位置。
+
+第三步：把贴纸滤镜加入到依赖链中，和其他美颜滤镜加入方式一致。
+      
+（具体使用参考demo）
