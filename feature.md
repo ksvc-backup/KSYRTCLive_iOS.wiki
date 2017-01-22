@@ -23,7 +23,7 @@
 
 ## faceunity贴纸集成
 
-# 注意demo里faceunity为试用证书，正式证书请自行向faceunity申请！！！本demo只做使用演示。
+# (由于商务风险，不携带鉴权证书，只有15s试用，需要完整鉴权证书，请联系faceunity，大客户需要试用，请联系金山云客服）
 
 导入的库和头文件：
 * framework/faceunity/libnama.a
