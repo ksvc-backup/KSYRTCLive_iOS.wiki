@@ -22,6 +22,9 @@
 ```
 
 ## faceunity贴纸集成
+
+注意demo里faceunity为试用版本，正式版本请自行向faceunity申请！！！
+
 导入的库和头文件：
 * framework/faceunity/libnama.a
 * framework/faceunity/authpack.h
