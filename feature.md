@@ -23,7 +23,7 @@
 
 ## faceunity贴纸集成
 
-注意demo里faceunity为试用证书，正式证书请自行向faceunity申请！！！本demo只做使用演示。
+# 注意demo里faceunity为试用证书，正式证书请自行向faceunity申请！！！本demo只做使用演示。
 
 导入的库和头文件：
 * framework/faceunity/libnama.a
