@@ -143,8 +143,13 @@ _kit.cameraPosition = [self.presetCfgView cameraPos];／／摄像头位置}
 * 拒绝连麦
 ```
 [_kit.rtcSteamer rejectCall];
-
 ```
+* 打开log
+* /*
+*  @abstract 是否打开RTC的日志
+*  */
+* @property (nonatomic, assign) BOOL openRtcLog;
+
 ### 5. 主播侧音视频融合图
 ![rtc](wiki/images/rtc.png)
 
