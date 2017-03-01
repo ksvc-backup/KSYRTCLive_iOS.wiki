@@ -53,3 +53,19 @@ index就是第一步操作里数组的index位置。
 第三步：把贴纸滤镜加入到依赖链中，和其他美颜滤镜加入方式一致。
       
 （具体使用参考demo）
+
+## 商汤贴纸集成
+# (由于商务风险，不携带鉴权证书，需要完整鉴权证书，请联系商汤，大客户需要试用，请联系金山云客服）
+### 商汤的证书系列：
+* Appid 商汤ID
+* appKey 商汤Key
+* SENSEME.lic 商汤证书
+* 商汤库  类似framework/sense下的文件包
+
+### 如何集成：
+* 导入source/KSYSTFilter.h/m 文件。
+* 导入商汤的文件包（一定要包含linsece）
+* 用Appid和appKey初始化KSYSTFilter（具体参见KSYRTCKitDemoVC的setupsense示例代码）
+
+
+
