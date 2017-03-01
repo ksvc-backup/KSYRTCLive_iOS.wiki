@@ -63,9 +63,17 @@ index就是第一步操作里数组的index位置。
 * 商汤库  类似framework/sense下的文件包
 
 ### 如何集成：
+导入文件：
 * 导入source/KSYSTFilter.h/m 文件。
 * 导入商汤的文件包（一定要包含linsece）
-* 用Appid和appKey初始化KSYSTFilter（具体参见KSYRTCKitDemoVC的setupsense示例代码）
 
-
+示例代码:
+（具体参见KSYRTCKitDemoVC的setupsense示例代码）
+* 用Appid和appKey初始化KSYSTFilter
+* 调用changeSticker更改贴纸。
+* 设置KSYSTFilter滤镜。
+```
+[_kit setupFilter:_ksySTFitler];
+_kit.curfilter = _ksySTFitler;
+```
 
